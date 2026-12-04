@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "weeny-cloud",
+  "version": "0.1.0",
+  "description": "Deploy and operate apps on your Weeny Cloud Linux server from Hermes Agent.",
+  "author": {
+    "name": "Weeny Cloud",
+    "url": "https://weeny.cloud"
+  },
+  "homepage": "https://weeny.cloud",
+  "repository": "https://github.com/weeny-cloud/hermes-plugin",
+  "keywords": ["hosting", "deploy", "linux", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "weeny": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
